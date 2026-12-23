@@ -44,8 +44,6 @@ pathspec==0.12.1
     # via black
 pexpect==4.9.0
     # via ipython
-pip==25.2
-    # via pip-tools
 pip-tools==7.5.0
     # via -r dev.in
 platformdirs==4.3.8
@@ -70,8 +68,6 @@ pyproject-hooks==1.2.0
     #   pip-tools
 pyyaml==6.0.2
     # via pre-commit
-setuptools==80.9.0
-    # via pip-tools
 stack-data==0.6.3
     # via ipython
 traitlets==5.14.3
