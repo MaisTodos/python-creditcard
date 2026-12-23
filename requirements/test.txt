@@ -20,10 +20,12 @@ click==8.2.1
     #   nltk
     #   safety
     #   typer
-coverage==7.10.2
+coverage[toml]==7.10.2
     # via pytest-cov
 cryptography==45.0.6
     # via authlib
+defusedxml==0.7.1
+    # via nltk
 dparse==0.6.4
     # via
     #   safety
@@ -61,7 +63,7 @@ mccabe==0.7.0
     # via flake8
 mdurl==0.1.2
     # via markdown-it-py
-nltk==3.9.1
+nltk==3.10.4
     # via safety
 packaging==25.0
     # via
@@ -110,13 +112,9 @@ ruamel-yaml==0.18.14
     # via
     #   safety
     #   safety-schemas
-ruamel-yaml-clib==0.2.12
-    # via ruamel-yaml
 safety==3.6.0
     # via -r test.in
 safety-schemas==0.0.14
-    # via safety
-setuptools==80.9.0
     # via safety
 shellingham==1.5.4
     # via typer
